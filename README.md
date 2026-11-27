@@ -6,7 +6,7 @@ Sistema de assistência técnica de celulares para Windows.
 
 - .NET 10
 - WPF
-- ASP.NET Core Web API
+- ASP.NET Core
 - Entity Framework Core
 - SQLite
 - Clean Architecture
